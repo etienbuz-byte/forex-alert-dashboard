@@ -1,0 +1,8 @@
+{
+  "name": "forex-alert-dashboard",
+  "version": "1.0.0",
+  "description": "Real-time Forex Price Monitoring PWA with EMA, RSI, MACD, and Box Breakout Alerts",
+  "keywords": ["forex", "trading", "pwa", "alerts", "nextjs"],
+  "author": "Forex Trader",
+  "license": "MIT"
+}
